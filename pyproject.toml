@@ -1,0 +1,14 @@
+[project]
+name = "micrometh"
+version = "0.1.0"
+description = "Efficiently extract methylation information from HiFi PacBio metagenomic BAM files"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pysam>=0.23.3",
+    "pandas>=2.2.0",
+    "pyarrow>=18.0.0",
+]
+
+[project.scripts]
+micrometh = "main:main"
