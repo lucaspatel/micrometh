@@ -16,12 +16,12 @@ Efficiently extract methylation information from HiFi PacBio reads derived from 
 ## Installation
 
 ```bash
-uv pip install -e .
+uv sync
 ```
 
-Or with dependencies:
+Or install in development mode:
 ```bash
-uv sync
+uv pip install -e .
 ```
 
 ## Usage
@@ -211,6 +211,30 @@ Built with:
 - pandas for data handling
 - pyarrow for Parquet support
 - uv for package management
+
+### Running Tests
+
+Install development dependencies:
+```bash
+uv pip install -e ".[dev]"
+```
+
+Run the test suite:
+```bash
+uv run pytest tests/
+```
+
+Run with verbose output:
+```bash
+uv run pytest tests/ -v
+```
+
+The test suite includes:
+- **Unit tests** (`test_parsing.py`) - MM/ML tag parsing validation
+- **Integration tests** (`test_integration.py`) - End-to-end processing with test data
+- **CLI tests** (`test_cli.py`) - Command-line interface validation
+- **Output tests** (`test_output.py`) - CSV/Parquet/JSON format validation
+- **Edge case tests** (`test_edge_cases.py`) - Error handling and boundary conditions
 
 ## References
 

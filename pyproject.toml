@@ -10,5 +10,13 @@ dependencies = [
     "pyarrow>=18.0.0",
 ]
 
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
 [project.scripts]
 micrometh = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
